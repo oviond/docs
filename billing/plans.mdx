@@ -1,34 +1,37 @@
 ---
 title: "Plans"
-description: "Understand Oviond's agency plan and how pricing scales with your client count."
+description: "Oviond's Solo, Agency and Enterprise plans, what each includes, and how to change plan."
 ---
 
-Oviond is a single agency plan that scales with the number of clients you report for. Every core feature stays included as you grow — you only change the client count. API and MCP access are included.
+Oviond has three plans: **Solo**, **Agency** and **Enterprise**. Every plan has 100+ data sources, reports and dashboards for every client, scheduled report delivery, Ask Oviond and the MCP server.
 
 <Note>
   Managing billing requires admin or owner permissions.
 </Note>
 
-## How pricing works
+## The plans
 
-Go to **Settings → Billing** to see the plan and pricing. Choose how many clients you report for, and the price updates instantly.
+| | Solo | Agency | Enterprise |
+|---|---|---|---|
+| Clients | Up to 10 | 15 to 100 | 101+ |
+| Price | $79/month | $149/month for 15 clients, then $7 per client | From $799/month |
+| Users | 3 | Unlimited | Unlimited |
+| Custom domains | None | 1, for your agency | One per client |
+| API keys | No (MCP still works) | Yes | Yes |
 
-- A **client** is one reporting profile, brand, store, branch, or business you report for.
-- Pick **Monthly** or **Annual** billing. Annual billing saves 20% versus paying monthly.
-- The per-client price is shown alongside the total so you can see how it scales.
+- **Solo** is one flat price for up to 10 clients. Your logo and colors go on your reports.
+- **Agency** starts with 15 clients. Add clients one at a time, up to 100.
+- **Enterprise** is quoted for your client list. It adds volume pricing, a dedicated account manager, custom integrations and priority feature requests.
 
-<Note>
-  Pricing starts at $49/month for 5 clients. Exact pricing and client counts come from Stripe and are shown live in the billing page, so treat any figures here as illustrative.
-</Note>
+A **client** is one reporting profile, brand, store, branch or business you report for.
 
-## Plan usage
+On the billing page, the card of the plan you're on shows **Current Plan**.
 
-The billing page shows your current usage at the top:
+## Monthly or annual
 
-- **Account Status** — your subscription state, for example active, on trial, or payment overdue
-- **Active Clients** — clients used against the limit included in your plan
+Pick **Monthly** or **Annual** above the plan cards. Annual billing gives you **2 months free**: you pay for 10 months and get 12.
 
-When you approach your client limit, Oviond flags it so you can increase your count.
+Once you pay annually, you can't move back to monthly.
 
 ## Change your plan
 
@@ -36,26 +39,48 @@ When you approach your client limit, Oviond flags it so you can increase your co
   <Step title="Open Billing">
     Go to **Settings → Billing**.
   </Step>
-  <Step title="Set your client count">
-    Use the slider or the **+ / −** stepper to choose how many clients you report for, and pick **Monthly** or **Annual**. You can't select fewer clients than you're already using.
+  <Step title="Pick a plan">
+    Choose **Monthly** or **Annual**. On the **Agency** card, use the **+ / −** stepper to set how many clients you need.
   </Step>
-  <Step title="Subscribe or update">
-    - If you're on a trial or have no active subscription, click **Select Plan** to go to Stripe-hosted checkout and enter payment details.
-    - If you already have an active subscription, click **Update Plan**. Oviond previews the prorated charge or credit, and you confirm the change in-app — no return to checkout.
+  <Step title="Subscribe or change">
+    - On a trial, or with no active subscription, click **Choose Solo** or **Choose Agency**. You go to Stripe-hosted checkout to enter your payment details.
+    - With an active subscription, the button says **Upgrade Plan**, **Downgrade Plan** or **Switch to Annual**. Oviond shows what you pay now, and you confirm the change in the app.
   </Step>
 </Steps>
 
-## Enterprise and volume pricing
+When you move to fewer clients, or from Agency to Solo, you keep your current plan until the end of the billing period you already paid for. The new plan starts after that.
 
-If you need volume pricing, custom onboarding, or specific integration or security requirements, use **Get in touch** on the billing page to contact the Oviond team.
+## What happens at a plan limit
+
+- **Users** — Solo includes 3 users, pending invites included. When all 3 are taken, **Invite user** is turned off. To invite more, move to Agency or remove a user first.
+- **Custom domains** — custom domains start on Agency, which includes 1. For one per client, talk to us about Enterprise.
+- **API keys** — API keys are on Agency and Enterprise. On Solo, you can't create keys and existing keys stop working, but the MCP server still works. See [API keys](/api-keys/add).
+
+### After you move to a smaller plan
+
+The change goes through when you pay. If your account then has more than the new plan allows — more clients, more users or a custom domain on Solo — it is locked until you are back under the limit. While it is locked you can still see everything and remove things, and the billing page and the page in question show what to remove:
+
+- **Clients** — archive the extra clients.
+- **Users** — remove users or revoke pending invites in **Settings → Users**.
+- **Custom domains** — remove the domain in **Settings → Custom domains**.
+
+Or move back up to a plan that fits, and the account unlocks straight away.
+
+## Enterprise
+
+For more than 100 clients, click **Talk to our team** on the Enterprise card. It opens a chat with our team.
 
 ## Need more time on your trial?
 
-While you're on a trial, the billing page shows **Request 15 Day Trial Extension**. It opens a chat with our support team to ask for 15 more days.
+The free trial is 15 days on the Agency plan, with 15 clients. During the trial, the Agency card shows **Current Plan · Trial**, and the top of the billing page says when your trial ends. Once the trial has ended, the billing page shows **Request 15 Day Trial Extension**. It opens a chat with our support team to ask for 15 more days.
 
 ## Custom plans
 
-Some agencies have a plan our team set up for them. The billing page then shows **Your plan** with its own limits, and no plan selector. To change it, click **Get in touch** and we'll adjust it for you.
+Some agencies have a plan our team set up for them. The billing page then shows **Your plan** with its own limits, and no plan cards. To change it, click **Get in touch** and we'll adjust it for you.
+
+## Older plans
+
+If you pay on a plan we no longer sell, nothing changes for you. You keep your plan and the limits you have today, and your billing page stays the same: you can still change your client count on the Agency plan slider. Solo, Agency and Enterprise are for new accounts and trials.
 
 ## Billed through Shopify
 
@@ -67,4 +92,4 @@ If you choose fewer clients than you have, the account is locked once Shopify ch
 
 ## Lifetime deal (LTD) add-ons
 
-If you bought a lifetime deal, the billing page shows add-ons instead of the plan selector: extra clients, extra custom domains, API and MCP server access, and Twitter (X) Insights. Prices are shown on the billing page.
+If you bought a lifetime deal, the billing page shows add-ons instead of the plan cards: extra clients, extra custom domains, API and MCP server access, and Twitter (X) Insights. Prices are shown on the billing page.
