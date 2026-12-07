@@ -17,6 +17,8 @@ There are three separate ways to reach Oviond, each with its own credential:
 
 API keys never work against MCP, and MCP tokens never work against the REST API — the surfaces are isolated by design.
 
+Users can turn on [two-factor authentication](/account/two-factor) with any authenticator app. Signing in with a password, Google or an email link then also needs a 6-digit code. The server checks this on every request, not just on the sign-in screen.
+
 ## Tenant isolation
 
 Every request is scoped to the account of the authenticated credential. The account is derived from the token — **never** from anything in the request body or query — so one account can't read or write another's data by passing a different ID. Requesting a resource that belongs to another account returns `404`, so IDs outside your tenant aren't even confirmed to exist.

@@ -1,0 +1,49 @@
+---
+title: "Two-factor authentication"
+description: "Ask for a code from an authenticator app each time you sign in."
+---
+
+Two-factor authentication (2FA) adds a second step to signing in. After your password, Google or email link, Oviond asks for a 6-digit code from an authenticator app on your phone. Someone who learns your password still can't get in without your phone.
+
+2FA is personal: each user turns it on for their own login. Go to **Settings → My account** and find **Two-factor authentication**.
+
+## Turn it on
+
+<Steps>
+  <Step title="Get an authenticator app">
+    Any authenticator app works — for example Google Authenticator, 1Password or Authy.
+  </Step>
+  <Step title="Click Turn on">
+    In **Two-factor authentication**, click **Turn on**. Oviond shows a QR code.
+  </Step>
+  <Step title="Scan the QR code">
+    Scan it with your authenticator app. Can't scan it? Type the key shown under the QR code into the app instead.
+  </Step>
+  <Step title="Enter the code">
+    Enter the 6-digit code the app shows and click **Turn on**. The status changes to **On**.
+  </Step>
+</Steps>
+
+When you turn 2FA on, Oviond signs you out on every other device. A device that is open but not in use can take up to an hour. Sign in there again with your code.
+
+## Sign in with 2FA
+
+Sign in as usual — with your password, **Continue with Google** or **Continue with Magic Link**. Then Oviond asks for your code: open your authenticator app, enter the 6-digit code and click **Verify**.
+
+Resetting a forgotten password also asks for your code before you can set a new password.
+
+## Add a backup device
+
+If you lose your phone, you can't sign in. To be safe, add a second device — for example a tablet or a password manager. Click **Add a backup device** and follow the same steps. A code from any of your devices works.
+
+## Remove a device or turn 2FA off
+
+Click the bin icon next to a device and enter a code from any of your devices to confirm. Removing your last device turns 2FA off — you then sign in without a code.
+
+## Lost all your devices?
+
+Contact support. After we check it's you, we remove 2FA from your login so you can sign in and set it up again.
+
+<Note>
+  2FA protects signing in to the app. [API keys](/authentication) and [connected AI apps](/mcp/auth) you created before turning 2FA on keep working. Revoke any you don't use in [Security settings](/account/security-settings).
+</Note>
