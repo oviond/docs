@@ -1,0 +1,44 @@
+---
+title: "December 2026"
+description: "Product and API release notes for Oviond."
+---
+
+<Update label="2026-12-07" description="Two-factor sign-in, and hide report pages">
+
+### Two-factor sign-in
+
+You can now ask for a 6-digit code from an authenticator app each time you sign in. Someone who learns your password still can't get in without your phone. Each user turns it on for their own login, in **Settings → My account**, under **Two-factor authentication**. See [Two-factor authentication](/account/two-factor).
+
+### Hide and show report pages
+
+Hide a page you want to keep but not show to your client yet. Click the **Hide page** icon in the page's tab, or choose **Hide page** from its **⋯** menu in the **Pages** tab. A hidden page is left out of the shared report, the PDF, automation emails, the page numbers and the table of contents. It stays in the **Pages** tab, marked **Hidden**. To bring it back, choose **Show page** from its **⋯** menu. See [Hide & show pages](/pages/hide).
+
+</Update>
+
+<Update label="2026-12-04" description="SE Ranking's new API">
+
+### SE Ranking's new API
+
+SE Ranking has a new API. Oviond now works with both the new API and the older one. If your SE Ranking account uses the new API, you can now connect it. Before, only the older API worked.
+
+One limit: **Backlink Reports** isn't in SE Ranking's new API, so it only works on the older one. On the new API, a widget from that view shows "SE Ranking does not offer this data with newer API keys." See [SE Ranking](/data-sources/se-ranking).
+
+</Update>
+
+<Update label="2026-12-03" description="Wrap Text in tables, Google Ads User Location and more">
+
+### Wrap Text in tables
+
+Tables have a new **Wrap Text** option. Long text in a cell goes onto more lines instead of being cut off. It works on ad previews in table cells too. It's off by default. See [Configure a widget](/widgets/configure).
+
+### Data source updates
+
+- **Google Ads:** a new **User Location** view shows where people really were when they saw your ads, not the place they searched for. See [Google Ads](/data-sources/google-ads).
+- **Google Business Profile:** a new **Avg. Star Rating** metric gives the average rating of the reviews written in the report dates. **Avg. Star Rating (Lifetime)** still gives the average of all reviews ever. Reviews that were changed in the report dates are now shown too, not only new ones. See [Google Business Profile](/data-sources/google-business-profile).
+- **Google Analytics 4:** **Item Views** and the other item metrics work again. See [Google Analytics 4](/data-sources/google-analytics-4-ga4).
+
+### Formulas and goals from Ask Oviond and MCP
+
+Calculated metrics and goals made with Ask Oviond or MCP now show each metric's name, like the ones you make in the app.
+
+</Update>

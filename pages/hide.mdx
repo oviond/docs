@@ -1,0 +1,35 @@
+---
+title: "Hide & show pages"
+description: "Hide a page from the shared report and the PDF, and show it again later."
+---
+
+## Hide a page
+
+Hide a page when you want to keep it but not show it to your client yet. Two ways:
+
+- Select the page. In the tab on its top-left corner, click the **Hide page** icon (the crossed-out eye).
+- Or, in the **Pages** tab, open the page's **⋯** menu and choose **Hide page**.
+
+A hidden page:
+
+- Leaves the editor. It stays only in the **Pages** tab, faded, with **Hidden** instead of a page number.
+- Is left out of the shared report, the PDF and automation emails.
+- Is left out of the table of contents. It has no page number, and the pages after it are numbered as if it wasn't there.
+
+If you hide the page you're on, the editor moves to the next page. To edit a hidden page, show it first.
+
+<Note>
+You can't hide the only page that is shown. A dashboard has one page, so it can't be hidden.
+</Note>
+
+## Show a page again
+
+In the **Pages** tab, open the hidden page's **⋯** menu and choose **Show page**.
+
+## Duplicate a hidden page
+
+A copy of a hidden page is hidden too. Show it when it's ready.
+
+## API
+
+`PUT /v1/pages/{page_id}` with `"visible": false` hides a page, and `"visible": true` shows it.
