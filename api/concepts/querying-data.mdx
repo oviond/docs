@@ -109,7 +109,7 @@ Three things in the response decide what you can combine:
 
 - **`data_view`** — a metric or dimension is only valid inside its own view. Mixing views in one query is rejected.
 - **`required_advanced`** — advanced settings the view can't run without (a Semrush region, a Mailchimp audience). Each entry names the `advanced` key and the message shown when it's missing.
-- **Field flags** — `single` (must be the only dimension), `deprecated` (retired by the vendor; still resolves, may return nothing) and `custom` (a per-account definition, not part of the static catalog).
+- **Field flags** — `single` (must be the only dimension), `deprecated` (retired by the vendor; still resolves, may return nothing), `custom` (a per-account definition, not part of the static catalog) and `dynamic` (a metric with one value per date, such as keyword positions — it shows only in a `table` chart).
 
 Other helpful endpoints:
 
