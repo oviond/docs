@@ -12,7 +12,7 @@ For a **Data Query** widget:
 - **Data Source** — the platform the widget reads from. Only sources linked to this client are listed. **Link New Data Source** connects another one without leaving the report.
 - **Metrics** — what the widget measures. You can pick several. Hover a metric or dimension to see what it means, its format and ID, and a link to its data source's page. On a **Deprecated** one, click the red note to see in the changelog when the vendor retired it.
 - **Dimension** — an optional breakdown, for example by date, campaign or country.
-- **Filter** — click **Add Filter** to keep only some rows. Pick a **Field**, an **Operator** and a **Value**. The **Field** list shows the widget's own metrics and dimensions — to filter on another dimension, add it to the widget first. With several filters, choose **AND** (all must match) or **OR** (any can match). **Reset** clears them.
+- **Filter** — click **Add Filter** to keep only some rows. Pick a **Field**, an **Operator** and a **Value**. The **Field** list shows the widget's own metrics and dimensions — to filter on another dimension, add it to the widget first. A metric with one value per date, such as **Positions**, is not in that list. With several filters, choose **AND** (all must match) or **OR** (any can match). **Reset** clears them.
 - **Format** and **Summary** — per metric, how values show (**Number**, **Percent**, **Currency**, **Text**, **Link** or **Date**) and how the total is worked out (**Sum**, **Average**, **Min** or **Max**).
 - **Show Advanced Settings** — extra options some platforms need, for example which campaigns, accounts or properties to include.
 
@@ -35,6 +35,8 @@ A widget follows the report's date range unless you give it its own. The date pi
 ### Chart type
 
 Under **Visualization Type**, pick how the data is drawn: **Scorecard**, **Line Chart**, **Area Chart** (also **Stacked Area** and **Percentage Area**), **Bar Chart** (also **Stacked Bar**), **Column** (also **Stacked Column** and **100% Stacked Column**), **Pie**, **Donut**, **Funnel Chart**, **Table** or **Geo Map**. Changing it keeps your data settings. Lines can be **Linear** or **Smooth**.
+
+Some metrics only fit some charts. A **Scorecard** shows one metric. A metric with one value per date, such as **Positions** (Semrush and SE Ranking keyword positions), shows only in a **Table**: one column per date, with the position and a green or red arrow for the change. The charts that don't fit are greyed out — hover one to see why.
 
 ### Name, description and icon
 
